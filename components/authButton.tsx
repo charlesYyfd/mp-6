@@ -1,23 +1,12 @@
 "use client";
 
 import {logIn} from "@/lib/auth";
+import Image from "next/image";
+import githubLogo from "@/public/github.png";
+export const AuthButton=()=>{
+    return <button onClick={()=>logIn()} className="bg-indigo-600 flex w-80 item center justify-center gap-2 rounded-lg">
+        <Image src={githubLogo} alt="Github Logo" width={31} height={31}/>
+        <span>Sign in with Github</span>
 
-export const authButton=()=>{
-    return <button onClick={()=>logIn()}>Sign in with Github</button>
+    </button>
 }
-/*import Image from "next/image";
-import googleLogo from "@/public/google.png";
-import {signIn} from "next-auth/react";
-
-export function SignInButton() {
-    const handleClick=()=>{
-        signIn("google");
-    }
-    return (
-        <button onClick={handleClick}
-        >
-            <Image src={googleLogo} alt="LOGO" width={40} height={40} />
-            <span>GOOGLE AUTH</span>
-        </button>
-    )
-}*/

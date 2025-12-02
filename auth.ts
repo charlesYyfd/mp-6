@@ -1,8 +1,8 @@
 import NextAuth from "next-auth";
-import GitHubProvider from "next-auth/providers/github";
+import GitHub from "next-auth/providers/github";
 
-export const {auth, handlers, signIn}= NextAuth( {
+export const { auth, handlers, signIn, signOut}= NextAuth( {
         providers: [
-            GitHubProvider
-        ]
+            GitHub
+        ],
     })
